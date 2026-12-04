@@ -1,0 +1,9 @@
+@import url("/Aporia/inhalte/spezies/_gemeinsam/medien-player.css");
+@import url("/Aporia/inhalte/spezies/Biologische%20Spezies/Aeromorphen/Hauptseite_%C3%BCbersicht/Spezies.css");
+
+.aero .aero-medien {
+    --side-left: url("/Aporia-Medien/assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Aeromorphen/Unterseiten/Medien/aeromorphen-ganzkoerper-03.webp");
+    --side-right: url("/Aporia-Medien/assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Aeromorphen/Unterseiten/Medien/aeromorphen-ganzkoerper-07.webp");
+}
+
+.aero-medien { --topic-art: url("/Aporia-Medien/assets/bilder/Alle%20Spezies%2B%C3%9Cbersicht/Biologische%20Spezies/Aeromorphen/Unterseiten/Medien/medien_flug_hero.webp"); }
